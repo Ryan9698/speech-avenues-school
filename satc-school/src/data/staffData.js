@@ -144,38 +144,9 @@ export const staffData = [
     imageSrc: '/images/staffimg/AshleyW.webp',
     color: 'pink',
   },
+
   {
     id: 5,
-    name: 'Mr. Bryan K',
-    title: 'Teacher Assistant',
-    shortDescription:
-      'Mr. Bryan is the driving force behind the fun, movement, and meaningful connections of SATC - Cultivation Communication Academy. As the creator of our recreational activities, he designs games, challenges, and events with purpose - bringing students together while supporting growth in communication and confidence.',
-    description: () => (
-      <>
-        <p>
-          Mr. Bryan is the driving force behind the fun, movement, and
-          meaningful connections of SATC - Cultivation Communication Academy. As
-          the creator of our recreational activities, he designs games,
-          challenges, and events with purpose - bringing students together while
-          supporting growth in communication and confidence.
-        </p>
-        <p>
-          Mr. Bryan holds unwavering patience and genuine passion for each
-          student he works with. Whether he is leading a group game, helping a
-          child navigate a challenge, or simply offering a high-five and a
-          smile, Mr. Bryan shows up with heart.
-        </p>
-        <p>
-          Outside of school, Mr. Bryan enjoys playing video games, beach
-          volleyball, and meeting new people.
-        </p>
-      </>
-    ),
-    imageSrc: '/images/staffimg/Bryan.webp',
-    color: 'pink',
-  },
-  {
-    id: 6,
     name: 'Mrs. Alyssa',
     title: 'Teacher Assistant',
     shortDescription:
@@ -203,40 +174,9 @@ export const staffData = [
     imageSrc: '/images/staffimg/Alyssa.webp',
     color: 'blue',
   },
+
   {
-    id: 7,
-    name: 'Miss Ashley P',
-    title: 'Teacher Assistant',
-    shortDescription:
-      'Miss Ashley joins us from New Jersey and brings with her a strong background in the medical field and EMS. Her healthcare experience has shaped her into someone who is calm, compassionate, and incredibly attentive to the needs of others.',
-    description: () => (
-      <>
-        <p>
-          Miss Ashley joins us from New Jersey and brings with her a strong
-          background in the medical field and EMS. Her healthcare experience has
-          shaped her into someone who is calm, compassionate, and incredibly
-          attentive to the needs of others. While she has built a career in the
-          medical world, her true passion has always been teaching and serving
-          as a supportive, steady presence for children.
-        </p>
-        <p>
-          She is dedicated to creating a safe, encouraging environment where
-          students feel valued and understood. Miss Ashley loves building
-          meaningful connections and takes pride in being both an advocate and a
-          positive role model for the children she works with.
-        </p>
-        <p>
-          In her free time, she enjoys spending time outdoors with her German
-          Shepherd/Husky mix and her boyfriend. They love staying active,
-          exercising, and embracing all things outdoors.
-        </p>
-      </>
-    ),
-    imageSrc: '/images/staffimg/AshleyP.webp',
-    color: 'blue',
-  },
-  {
-    id: 8,
+    id: 6,
     name: 'Mrs. Gabby',
     title: 'Administrative Assistant',
     shortDescription:
