@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Mission } from '@/components';
+import { Mission, DonateCTA } from '@/components';
 
 export default function Home() {
   return (
@@ -20,6 +20,9 @@ export default function Home() {
           />
         </div>
       </div> */}
+      {/* <div className="max-w-3xl mx-auto px-4 py-8">
+        <DonateCTA description="Help Communication Cultivation Academy build a lasting home for students and young adults with complex communication needs. Your support helps create a stable, welcoming environment where communication, independence, and meaningful learning opportunities can flourish." />
+      </div> */}
       <Image
         src="/images/newhero.webp"
         alt="Speech Avenues Therapy and educational programs"
@@ -28,6 +31,9 @@ export default function Home() {
         className="w-full h-auto md:mb-12 mb-8 rounded-sm"
       />
       <Mission />
+      <div className="max-w-3xl mx-auto px-4 py-8">
+        <DonateCTA description="Help Communication Cultivation Academy build a lasting home for students and young adults with complex communication needs. Your support helps create a stable, welcoming environment where communication, independence, and meaningful learning opportunities can flourish." />
+      </div>
     </div>
   );
 }

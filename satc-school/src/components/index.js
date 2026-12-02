@@ -10,3 +10,4 @@ export { PolaroidFrame } from './General';
 export { PolaroidCard } from './General';
 export { FramedImage } from './General';
 export { Modal } from './General';
+export { DonateCTA } from './General';

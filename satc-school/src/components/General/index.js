@@ -7,3 +7,4 @@ export { PolaroidFrame } from './PolaroidGallery';
 export { PolaroidCard } from './PolaroidGallery';
 export { FramedImage } from './FramedImage';
 export { Modal } from './Modal';
+export { DonateCTA } from './DonateCTA';

@@ -10,6 +10,13 @@ const navLinks = [
   { name: 'FAQs', href: '/faqs' },
   { name: 'Calendar', href: '/calendar' },
   { name: 'Gallery', href: '/gallery' },
+  {
+    name: 'Donate',
+    href: '/donate',
+    external: true,
+    featured: true,
+    url: 'https://www.zeffy.com/en-US/donation-form/help-cca-secure-a-lasting-home-2?source=org-page',
+  },
 ];
 
 export default function Navbar() {
@@ -34,12 +41,18 @@ export default function Navbar() {
         </div>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex gap-10 text-base font-medium">
+        <nav className="hidden md:flex gap-10 text-base font-medium items-center">
           {navLinks.map((link) => (
             <Link
               key={link.name}
-              href={link.href}
-              className="hover:text-pink-500 transition-colors duration-200"
+              href={link.external ? link.url : link.href}
+              target={link.external ? '_blank' : undefined}
+              rel={link.external ? 'noopener noreferrer' : undefined}
+              className={`transition-colors duration-200 ${
+                link.featured
+                  ? 'bg-indigo-600 hover:bg-indigo-700 text-white p-2 rounded-xl '
+                  : 'hover:text-pink-500'
+              }`}
             >
               {link.name}
             </Link>

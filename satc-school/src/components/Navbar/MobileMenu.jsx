@@ -12,6 +12,13 @@ const menuLinks = [
   { name: 'FAQs', href: '/faqs', icon: '❓' },
   { name: 'Calendar', href: '/calendar', icon: '📅' },
   { name: 'Gallery', href: '/gallery', icon: '📸' },
+  {
+    name: 'Donate',
+    href: '/donate',
+    icon: '💜',
+    external: true,
+    url: 'https://www.zeffy.com/en-US/donation-form/help-cca-secure-a-lasting-home-2?source=org-page',
+  },
 ];
 
 const linkVariants = {
@@ -61,8 +68,10 @@ export default function MobileMenu() {
                   variants={linkVariants}
                 >
                   <Link
-                    href={link.href}
+                    href={link.external ? link.url : link.href}
                     onClick={() => setIsOpen(false)}
+                    target={link.external ? '_blank' : undefined}
+                    rel={link.external ? 'noopener noreferrer' : undefined}
                     className="flex items-center gap-2 hover:scale-105 hover:text-pink-400 transition-transform duration-300"
                   >
                     <span>{link.icon}</span> {link.name}
